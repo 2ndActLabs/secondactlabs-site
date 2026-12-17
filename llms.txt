@@ -18,7 +18,7 @@ Know where you can park. Know until when. Pick a day and time and see every curb
 [App Store](https://apps.apple.com/us/app/street-legal-nyc-parking/id6798814534) · [streetlegalnyc.com](https://streetlegalnyc.com/)
 
 ### Silverkeep (In the Lab)
-A private photo library you’ll actually enjoy organizing. Silverkeep brings photos and videos together in an encrypted library on iPhone and Mac. As you move photos into collections, Unfiled shows what’s left to sort. Silverkeep is in development.
+A better home for your private photos. Silverkeep combines the privacy of an encrypted vault with the ease of a photo library. Organize years of photos and videos with tags and collections. Find one in thousands. Keep your iPhone and Mac in sync through iCloud. Silverkeep is in development.
 [Silverkeep at Second Act Labs](https://secondactlabs.com/#silverkeep)
 
 ## About

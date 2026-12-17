@@ -77,9 +77,10 @@ const streetLegal = html.indexOf('src="assets/street-legal-parked.png');
 if (streetLegal < 0 || html.indexOf('id="silverkeep"') < streetLegal || !lab.includes('>In the Lab<') || !lab.includes('>Silverkeep<')) {
   fail('Silverkeep should appear in the lab after the shipping products.');
 }
-for (const shot of ['unfiled', 'filed', 'library']) {
+for (const shot of ['covers', 'mac-library']) {
   const asset = 'assets/silverkeep-' + shot + '.webp';
-  if (!lab.includes('src="' + asset + '"') || !existsSync(resolve(repoRoot, asset)) || !statSync(resolve(repoRoot, asset)).size) {
+  if (!lab.includes('src="' + asset + '"') || !lab.includes('href="' + asset + '"') ||
+      !existsSync(resolve(repoRoot, asset)) || !statSync(resolve(repoRoot, asset)).size) {
     fail('Missing Silverkeep screenshot ' + asset);
   }
 }
