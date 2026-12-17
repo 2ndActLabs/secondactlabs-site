@@ -50,25 +50,22 @@
     .sk-screens{display:grid;grid-template-columns:minmax(0,1fr) 23%;gap:clamp(24px,3.8vw,56px);align-items:start}
     .sk-frame{display:block;overflow:hidden;border:1px solid rgba(244,241,234,0.14);border-top-color:rgba(244,241,234,0.28);background:#0e0d0b;box-shadow:0 60px 120px -40px rgba(0,0,0,0.8)}
     .sk-frame img{display:block;width:100%;height:auto}
-    .sk-frame a,.sk-phone{cursor:zoom-in}
+    .sk-screens{reading-flow:grid-rows}
+    .sk-frame{cursor:zoom-in}
+    .sk-frame:focus-visible{outline:2px solid #f4f1ea;outline-offset:4px}
     .sk-phone{border-radius:14% / 6.45%}
-    .sk-story{position:relative;margin:0;min-width:0;padding:0;border:0;display:grid;grid-template-columns:auto auto 1fr;column-gap:24px;row-gap:12px}
-    .sk-mac{grid-row:1;grid-column:1/-1;border-radius:14px;display:grid}
-    .sk-mac a{grid-area:1/1}
-    .sk-story input{position:absolute;left:0;bottom:20px;width:1px;height:1px;opacity:0}
-    .sk-story label{display:flex;align-items:center;min-height:44px;cursor:pointer;color:rgba(244,241,234,0.72);font:12px 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:0.1em}
-    .sk-story label:hover,.sk-story input:checked + label{color:#f4f1ea}
-    .sk-story input:checked + label{text-decoration:underline;text-underline-offset:6px}
-    .sk-story input:focus-visible + label,.sk-phone:focus-visible,.sk-mac:focus-within{outline:2px solid #f4f1ea;outline-offset:4px}
-    #sk-before:checked ~ .sk-mac a:last-child,#sk-after:checked ~ .sk-mac a:first-child{visibility:hidden}
+    .sk-mac{border-radius:14px}
+    @media (width > 760px){
+      .sk-phone{grid-area:1/2}
+      .sk-mac{grid-area:1/1}
+    }
     @media (forced-colors:active){
-      .sk-story input:focus-visible + label,.sk-phone:focus-visible,.sk-mac:focus-within{outline-color:Highlight}
+      .sk-frame:focus-visible{outline-color:Highlight}
     }
     @media (max-width:760px){
       .sk-screens{grid-template-columns:minmax(0,1fr);gap:40px}
-      .sk-phone{width:min(86%,320px);justify-self:center}
-      .sk-story{column-gap:16px;row-gap:6px}
-      .sk-story label{font-size:11px;letter-spacing:0.04em}
+      .sk-phone{width:min(86%,320px);justify-self:center;transform:none !important}
+      #silverkeep [data-rgrid]{margin-bottom:44px !important}
       .sk-mac{border-radius:7px}
     }
     @media (prefers-reduced-motion:reduce){
@@ -197,27 +194,16 @@
         <span style="display:inline-flex;flex-direction:column;gap:2px;color:rgba(244,241,234,0.55)"><span style="width:14px;height:3px;background:currentColor"></span><span style="width:14px;height:1px;background:currentColor"></span></span>
         <span id="silverkeep-name" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.24em;color:rgba(244,241,234,0.6);text-transform:uppercase">Silverkeep</span>
       </div>
-      <h2 style="margin:0;font-family:'EB Garamond',Georgia,serif;font-size:clamp(36px,3.9vw,56px);font-weight:500;letter-spacing:-0.02em;line-height:1.08;max-width:680px;text-wrap:balance">A private photo library you’ll actually enjoy organizing.</h2>
-      <p style="margin:26px 0 0;font-size:16px;font-weight:300;line-height:1.85;color:rgba(244,241,234,0.68);max-width:680px;text-wrap:pretty">Sort a whole trip on your Mac without taking your hands off the keyboard. Add a photo to a collection and the next one is ready. Unfiled shows what’s left. Your photos, videos, tags, and collections stay together in one encrypted library on iPhone and Mac.</p>
+      <h2 style="margin:0;font-family:'EB Garamond',Georgia,serif;font-size:clamp(36px,3.9vw,56px);font-weight:500;letter-spacing:-0.02em;line-height:1.08;max-width:680px;text-wrap:balance">A better home for your private photos.</h2>
+      <p style="margin:26px 0 0;font-size:16px;font-weight:300;line-height:1.85;color:rgba(244,241,234,0.79);max-width:680px;text-wrap:balance">Silverkeep combines the privacy of an encrypted vault with the ease of a photo library. Organize years of photos and videos with tags and collections. Find one in thousands. Keep your iPhone and Mac in sync <span style="white-space:nowrap">through iCloud.</span></p>
     </div>
   </div>
   <div data-reveal class="sk-screens">
-    <fieldset class="sk-story" aria-label="Filing three photos on Mac">
-      <input type="radio" name="sk-view" id="sk-before" checked>
-      <label for="sk-before">Before · 20 unfiled</label>
-      <input type="radio" name="sk-view" id="sk-after">
-      <label for="sk-after">After · 17 unfiled</label>
-      <div class="sk-frame sk-mac">
-        <a href="assets/silverkeep-unfiled.webp">
-          <img loading="lazy" width="2432" height="1616" src="assets/silverkeep-unfiled.webp" alt="Silverkeep on Mac. Three lake photos are selected in Unfiled, with 20 items to sort and 39 in the library.">
-        </a>
-        <a href="assets/silverkeep-filed.webp">
-          <img loading="lazy" width="2432" height="1616" src="assets/silverkeep-filed.webp" alt="After filing in Alpine, 17 items remain in Unfiled. A seaside village is selected next. All 39 items are still in the library.">
-        </a>
-      </div>
-    </fieldset>
-    <a class="sk-frame sk-phone" data-parallax="0.045" href="assets/silverkeep-library.webp">
-      <img loading="lazy" width="1206" height="2622" src="assets/silverkeep-library.webp" alt="Silverkeep on iPhone showing the 39-item library, with travel photos arranged in a three-column grid.">
+    <a class="sk-frame sk-phone" data-parallax="0.045" href="assets/silverkeep-covers.webp">
+      <img loading="lazy" width="1206" height="2622" src="assets/silverkeep-covers.webp" alt="Silverkeep on iPhone with collection names and counts on the cover photos, including Alpine and Summer.">
+    </a>
+    <a class="sk-frame sk-mac" href="assets/silverkeep-mac-library.webp">
+      <img loading="lazy" width="2720" height="1844" src="assets/silverkeep-mac-library.webp" alt="Silverkeep on Mac with four photos selected in a sample library of 2,087 items. The sidebar shows tags, collections, and sync on.">
     </a>
   </div>
 </section>
