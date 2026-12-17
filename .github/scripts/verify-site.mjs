@@ -72,8 +72,20 @@ if (!/<header\b[^>]*id="site-header"[^>]*>/.test(html)) {
   fail('The approved fixed masthead header is missing.');
 }
 
+const lab = html.match(/<section\b[^>]*\bid="silverkeep"[^>]*>([\s\S]*?)<\/section>/)?.[1] ?? '';
+const streetLegal = html.indexOf('src="assets/street-legal-parked.png');
+if (streetLegal < 0 || html.indexOf('id="silverkeep"') < streetLegal || !lab.includes('>In the Lab<') || !lab.includes('>Silverkeep<')) {
+  fail('Silverkeep should appear in the lab after the shipping products.');
+}
+for (const shot of ['unfiled', 'filed', 'library']) {
+  const asset = 'assets/silverkeep-' + shot + '.webp';
+  if (!lab.includes('src="' + asset + '"') || !existsSync(resolve(repoRoot, asset)) || !statSync(resolve(repoRoot, asset)).size) {
+    fail('Missing Silverkeep screenshot ' + asset);
+  }
+}
+
 const llms = readFileSync(resolve(repoRoot, 'llms.txt'), 'utf8');
-for (const requiredProduct of ['GenCatalog', 'Fieldnote', 'Street Legal']) {
+for (const requiredProduct of ['GenCatalog', 'Fieldnote', 'Street Legal', 'Silverkeep']) {
   if (!llms.includes(requiredProduct)) {
     fail(`llms.txt is missing product: ${requiredProduct}`);
   }
@@ -94,4 +106,4 @@ if (failures.length > 0) {
   process.exit(1);
 }
 
-console.log(`Verified Second Act Labs ${contract.identity}: required identity, three-product hero, machine-readable copy, and ${Object.keys(contract.identityAssetSha256).length} pinned identity assets.`);
+console.log(`Verified Second Act Labs ${contract.identity}: required identity, three-product hero, Silverkeep lab preview, machine-readable copy, and ${Object.keys(contract.identityAssetSha256).length} pinned identity assets.`);
