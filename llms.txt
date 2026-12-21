@@ -19,7 +19,7 @@ Know where you can park. Know until when. Pick a day and time and see every curb
 
 ### Silverkeep (In the Lab)
 A better home for your private photos. Silverkeep combines the privacy of an encrypted vault with the ease of a photo library. Organize years of photos and videos with tags and collections. Find one in thousands. Keep your iPhone and Mac in sync through iCloud. Silverkeep is in development.
-[getsilverkeep.com](https://getsilverkeep.com/)
+[www.getsilverkeep.com](https://www.getsilverkeep.com)
 
 ## About
 
