@@ -1,0 +1,10 @@
+# Second Act Labs development log
+
+## 2026-12-21 00:28 UTC — Silverkeep website link
+
+- Goal — Link the existing Silverkeep preview and its listing in `llms.txt` to https://getsilverkeep.com/. Keep “In the Lab,” the three shipping products in the hero, and both full-size screenshot links. Verify the layout, destination, required checks and production homepage.
+- Baseline — The clean checkout at `22cb782` was behind GitHub. Fast-forwarded to `7057c15` (PR #8) before branching to `codex/silverkeep-link`. This preserved the updated Mac library and iPhone Collections preview. The live homepage matched that revision byte for byte. The site verifier passed on both revisions. No earlier project log was present.
+- Decision — Follow the existing underlined product link pattern under the description. The local DNS resolver returned no address for the new domain. Public resolvers returned addresses, but the first HTTPS check returned 403. Check the actual destination in a browser before release.
+- 00:29 UTC — Added the link to `index.html`, replaced the self-reference in `llms.txt`, and advanced the homepage date in `sitemap.xml`. The site verifier and `git diff --check` passed. A second HTTPS check against the other published address returned Cloudflare error 1034. No DNS or hosting changes made.
+- 00:30 UTC — Chromium and WebKit passed at 320, 390, 761, 1440 and 2520 px, including a separate 390 px check without JavaScript. The masthead was visible on load, all six images decoded after scrolling and no width overflowed. Compared the old and new sections at 390 and 1440 px. The domain fits on one line above the unchanged screenshots.
+- 00:31 UTC — The first keyboard visit failed with local DNS. Both addresses from public DNS subsequently served the Silverkeep homepage. A fresh Chromium test using a public address for the host confirmed tap and Tab/Enter opened https://getsilverkeep.com/ with HTTP 200 and the Silverkeep page title. Next, verify the pull request and production parity on GitHub and retest with normal DNS.
