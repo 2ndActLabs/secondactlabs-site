@@ -1,31 +1,40 @@
 # Second Act Labs
 
-> A one-person software studio. Every product built because it had to exist. Software, taken personally.
+> Software, taken personally.
+
+Second Act Labs is an independent software studio building thoughtful, privacy-conscious apps, including GenCatalog, Fieldnote, Street Legal and Silverkeep. One person designs, builds and supports all four.
 
 ## Products
 
-### GenCatalog
-The permanent memory for AI creation. Keeps every image, video, prompt and setting from AI tools (Midjourney, Grok Imagine, Gemini, GPT Image and more) in a local library you own, on your own disk. Mac and Windows. $99/year.
-[gencatalog.app](https://gencatalog.app)
+### [GenCatalog](https://gencatalog.app/)
 
-### Fieldnote (available now)
-A private, watch-first voice journal. Speak into your Apple Watch on a walk; come home to searchable Pages and brief Notes grounded in your words. Local-first; nothing leaves your devices. An optional Face ID lock protects the journal on iPhone.
-[fieldnotejournal.com](https://fieldnotejournal.com/)
+A permanent memory for AI creation. Keep AI images and videos in a searchable library on Mac or Windows, together with the prompts and generation details each source provides. The desktop plan is $99 per year. The iPhone and iPad companion can connect to a desktop library.
+
+### [Fieldnote](https://fieldnotejournal.com/)
+
+A voice journal for iPhone and Apple Watch. Record on Apple Watch without carrying the paired iPhone. When the recording reaches the iPhone, it becomes a searchable transcript. With Apple Intelligence, Fieldnote can add a short note based on your words. Transcription and notes are processed on the device. No Fieldnote account is required.
+
 [Download Fieldnote on the App Store](https://apps.apple.com/us/app/fieldnote-a-voice-journal/id6794043971)
 
-### Street Legal (available on the App Store)
-Know where you can park. Know until when. Pick a day and time and see every curb in Manhattan colored by what is legal. Street cleaning, hydrants, school-day rules, meters, and the exact hour you will need to move are evaluated together on a single map. Decisions are backed by posted signs and continuously validated against city enforcement data. Where the data cannot be trusted, Street Legal says Unknown instead of guessing. iPhone. New York City; coverage varies by curb.
-[App Store](https://apps.apple.com/us/app/street-legal-nyc-parking/id6798814534) · [streetlegalnyc.com](https://streetlegalnyc.com/)
+### [Street Legal](https://streetlegalnyc.com/)
 
-### Silverkeep (In the Lab)
-A better home for your private photos. Silverkeep combines the privacy of an encrypted vault with the ease of a photo library. Organize years of photos and videos with tags and collections. Find one in thousands. Keep your iPhone and Mac in sync through iCloud. Silverkeep is in development.
-[www.getsilverkeep.com](https://www.getsilverkeep.com)
+Check parking rules for a New York City curb on iPhone, see when the rules change and find nearby curbs whose rules work for a planned stay. Coverage varies by curb. Street Legal flags uncertain answers and cannot detect empty spaces. Check the posted signs.
 
-## About
+[Download Street Legal on the App Store](https://apps.apple.com/us/app/street-legal-nyc-parking/id6798814534)
 
-Second Act Labs is an independent, one-person software studio. The founder's first act was spent finding and backing other people's ideas — A&R, venture capital, startups; the second act began in his 40s, building his own. Anonymous founder, shipping in public.
+### [Silverkeep](https://www.getsilverkeep.com/) (In the Lab)
 
-## Links
+An encrypted photo vault with a searchable library for iPhone and Mac. Browse, search and organize a private collection. Silverkeep is in development.
 
-- [Website](https://secondactlabs.com)
-- [X / Twitter](https://x.com/2ndActBuilder)
+## The Second Act
+
+My first act was spent finding and backing other people’s ideas. First in music, then in venture capital and startups.
+
+Somewhere in my forties, I decided it was time to start building my own.
+
+Every product here began with something I wanted to exist. I hope you find something here you wanted, too.
+
+## Studio
+
+- [Second Act Labs](https://secondactlabs.com/)
+- [Second Act Labs on X](https://x.com/2ndActBuilder)

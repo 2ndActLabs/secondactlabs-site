@@ -29,7 +29,7 @@
     "family:'IBM Plex Mono'",
     "<span>Second <em>Act</em> Labs</span>",
     "Software, taken personally.",
-    "grid-template-columns:repeat(3,minmax(0,1fr))",
+    "grid-template-columns:repeat(4,minmax(0,1fr))",
     "Built by",
     "href=\"/favicon.ico\"",
     "href=\"/avatar-180.png\"",
@@ -49,7 +49,7 @@
     "getshachar.com"
   ],
   "expectedCounts": {
-    "class=\"idx\"": 3,
+    "class=\"idx\"": 4,
     "Second <em>Act</em> Labs": 2,
     "<section data-rhero": 1
   },
