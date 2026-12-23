@@ -3,271 +3,383 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Second Act Labs — Software, Taken Personally</title>
-  <meta name="description" content="Second Act Labs is a one-person software studio. GenCatalog, Fieldnote, and Street Legal are available now. Silverkeep is in the lab." />
-  <link rel="canonical" href="https://secondactlabs.com" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://secondactlabs.com" />
-  <meta property="og:title" content="Second Act Labs — Software, Taken Personally" />
-  <meta property="og:description" content="Every product built because it had to exist. GenCatalog, Fieldnote, and Street Legal are available now. Silverkeep is in the lab." />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Second Act Labs — Software, Taken Personally" />
-  <meta name="twitter:description" content="Every product built because it had to exist. GenCatalog, Fieldnote, and Street Legal are available now. Silverkeep is in the lab." />
+  <title>Second Act Labs | Software, Taken Personally</title>
+  <meta name="description" content="Second Act Labs is an independent software studio building thoughtful, privacy-conscious apps, including GenCatalog, Fieldnote, Street Legal and Silverkeep.">
+  <link rel="canonical" href="https://secondactlabs.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Second Act Labs">
+  <meta property="og:url" content="https://secondactlabs.com/">
+  <meta property="og:title" content="Second Act Labs | Software, Taken Personally">
+  <meta property="og:description" content="Second Act Labs is an independent software studio building thoughtful, privacy-conscious apps, including GenCatalog, Fieldnote, Street Legal and Silverkeep.">
+  <meta property="og:image" content="https://secondactlabs.com/assets/second-act-labs.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Second Act Labs. Software, taken personally.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@2ndActBuilder">
+  <meta name="twitter:title" content="Second Act Labs | Software, Taken Personally">
+  <meta name="twitter:description" content="Second Act Labs is an independent software studio building thoughtful, privacy-conscious apps, including GenCatalog, Fieldnote, Street Legal and Silverkeep.">
+  <meta name="twitter:image" content="https://secondactlabs.com/assets/second-act-labs.png">
+  <meta name="twitter:image:alt" content="Second Act Labs. Software, taken personally.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Second Act Labs",
+    "url": "https://secondactlabs.com/",
+    "logo": "https://secondactlabs.com/avatar-512.png",
+    "sameAs": ["https://x.com/2ndActBuilder"]
+  }
+  </script>
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="apple-touch-icon" href="/avatar-180.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Archivo:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=Archivo:wght@300;400;500&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <style>
-    html,body{margin:0;padding:0;background:#0b0a09;color:#f4f1ea;font-family:'Archivo',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-    a{color:#f4f1ea;text-decoration:none}
-    ::selection{background:#f4f1ea;color:#0b0a09}
-    em{font-style:italic}
-    @keyframes heroIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
-    @keyframes pulseDot{0%,100%{opacity:1}50%{opacity:0.25}}
-    .lnk{transition:color 0.3s}
-    .lnk:hover{color:#f4f1ea !important}
-    .ulnk{transition:color 0.3s,border-color 0.3s}
-    .ulnk:hover{color:#f4f1ea !important;border-bottom-color:#f4f1ea !important}
-    .idx{transition:color 0.3s,border-color 0.3s}
-    .idx:hover{color:#f4f1ea !important;border-top-color:rgba(244,241,234,0.4) !important}
-    @media (max-width:760px){
-      [data-rpad]{padding-left:22px !important;padding-right:22px !important}
-      [data-rgrid]{grid-template-columns:1fr !important;gap:36px !important}
-      [data-rcols]{grid-template-columns:1fr !important}
-      [data-rrow]{flex-direction:column !important;align-items:flex-start !important;gap:12px !important}
-      [data-rrow] p{width:auto !important}
-      [data-rbar]{grid-template-columns:1fr !important;gap:0 !important;padding:18px 22px !important}
-      [data-rbar] > a{padding-top:11px !important;padding-bottom:11px !important}
-      [data-rhead]{padding:18px 22px !important}
-      [data-rhero]{height:88vh !important;min-height:560px !important}
-      [data-rprop]{margin-bottom:260px !important;max-width:none !important}
-      [data-rvert]{padding-top:80px !important;padding-bottom:36px !important}
-      [data-rphone]{max-width:390px !important}
-      [data-rfoot]{flex-direction:column !important;align-items:flex-start !important;gap:14px !important}
+    :root{
+      --ink:#0b0a09;
+      --paper:#f4f1ea;
+      --muted:rgba(244,241,234,.62);
+      --rule:1px solid rgba(244,241,234,.15);
+      --serif:'EB Garamond',Georgia,serif;
+      --inset:44px;
+      color-scheme:dark;
+      -webkit-text-size-adjust:100%;
+      text-size-adjust:100%;
     }
-    .sk-screens{display:grid;grid-template-columns:minmax(0,1fr) 23%;gap:clamp(24px,3.8vw,56px);align-items:start}
-    .sk-frame{display:block;overflow:hidden;border:1px solid rgba(244,241,234,0.14);border-top-color:rgba(244,241,234,0.28);background:#0e0d0b;box-shadow:0 60px 120px -40px rgba(0,0,0,0.8)}
-    .sk-frame img{display:block;width:100%;height:auto}
-    .sk-screens{reading-flow:grid-rows}
-    .sk-frame{cursor:zoom-in}
-    .sk-frame:focus-visible{outline:2px solid #f4f1ea;outline-offset:4px}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--ink);color:var(--paper);font-family:'Archivo',Arial,sans-serif;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+    h1,h2,h3,p,dl,dd{margin:0}
+    a{color:inherit;text-decoration:none;scroll-margin-block:84px}
+    a:focus-visible{outline:2px solid var(--paper);outline-offset:4px}
+    ::selection{background:var(--paper);color:var(--ink)}
+    [data-rpad]{width:100%;max-width:calc(1280px + 2 * var(--inset));margin-inline:auto;padding-inline:var(--inset)}
+    .mark,.colophon{display:flex;align-items:center;gap:10px;font:400 19px var(--serif);letter-spacing:-.01em}
+    .mark::before,.product-name::before,.colophon span::before{
+      content:"";display:inline-block;flex:none;width:16px;height:2px;border-block:3px solid currentColor;border-block-end-width:1px
+    }
+    .lnk,.ulnk,.idx,.label,.product-name,dl,.credits{
+      font-family:'IBM Plex Mono',monospace;font-size:.6875rem;line-height:1.45;font-weight:400;letter-spacing:.12em;text-transform:uppercase
+    }
+    .lnk,.ulnk,.idx{min-height:44px;display:inline-flex;align-items:center;transition:color .3s,border-color .3s}
+    .lnk{color:var(--muted)}
+    .lnk:hover,.lnk:focus-visible,.idx:hover,.idx:focus-visible{color:var(--paper)}
+    .links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px}
+    .ulnk{font-size:.75rem;letter-spacing:.14em;border-bottom:1px solid rgba(244,241,234,.4);padding-top:8px;overflow-wrap:anywhere}
+    .ulnk:hover,.ulnk:focus-visible{border-color:var(--paper)}
+    @keyframes heroIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    @keyframes pulseDot{0%,100%{opacity:1}50%{opacity:.25}}
+    #site-header{
+      position:fixed;inset:0 0 auto;z-index:50;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;
+      gap:0 10px;padding:15px var(--inset);transition:transform .5s cubic-bezier(.16,1,.3,1),opacity .4s ease
+    }
+    #site-header.scrolled{background:linear-gradient(var(--ink) 20%,rgba(11,10,9,.93) 65%,transparent)}
+    #site-header.hidden:not(:focus-within),body:has(main :focus-visible) #site-header.scrolled{transform:translateY(-140%);opacity:0;pointer-events:none}
+    #site-header:focus-within,body:has(main :focus-visible) #site-header{transition:none}
+    [data-rhero]{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:100vh;min-height:100svh;padding-block:112px max(16px,env(safe-area-inset-bottom))}
+    #hero-field{position:absolute;inset:0;width:100%;height:100%;display:block}
+    [data-rhero]::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(11,10,9,.35),rgba(11,10,9,0) 26%,rgba(11,10,9,.72) 84%,var(--ink))}
+    [data-rhero] [data-rpad]{position:relative;z-index:1}
+    [data-rprop]{
+      margin-bottom:clamp(48px,10vh,106px);margin-bottom:clamp(48px,10svh,106px);max-width:13ch;
+      font-size:clamp(min(2.75rem,18vw),7.4vw,7.75rem);font-weight:500;letter-spacing:-.045em;line-height:.98;text-wrap:balance;
+      animation:heroIn 1.4s cubic-bezier(.16,1,.3,1) .25s backwards
+    }
+    [data-rbar]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;animation:heroIn 1.4s cubic-bezier(.16,1,.3,1) .9s backwards}
+    .idx{justify-content:space-between;gap:4px 10px;flex-wrap:wrap;padding:14px 0 8px;border-top:var(--rule);color:rgba(244,241,234,.86);letter-spacing:.105em}
+    .idx > span:first-child{font-weight:500}
+    .idx > span:last-child{color:var(--muted);transition:color .3s}
+    .idx:hover,.idx:focus-visible{border-color:rgba(244,241,234,.55)}
+    .idx:is(:hover,:focus-visible) > span:last-child{color:inherit}
+    [data-rbar]:focus-within,[data-reveal]:focus-within{animation:none;transition:none;opacity:1;transform:none}
+
+    [data-rvert]{padding-block:170px 60px}
+    [data-rgrid]{display:grid;grid-template-columns:clamp(210px,23vw,300px) minmax(0,1fr);gap:clamp(36px,4.6vw,64px);align-items:end;margin-bottom:72px}
+    dl{letter-spacing:.1em}
+    dl div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px}
+    dl div:not(:last-child){padding-bottom:11px;margin-bottom:11px;border-bottom:var(--rule)}
+    dt,.label,.product-name,.credits{color:var(--muted)}
+    dd{margin-left:auto;text-align:right}
+    .available::before{content:"";display:inline-block;vertical-align:middle;width:5px;height:5px;margin-right:8px;border-radius:50%;background:currentColor;animation:pulseDot 2.4s ease-in-out infinite}
+    .label,.product-name{letter-spacing:.24em}
+    .product-name{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+    .product-name::before,.colophon span::before{width:14px}
+    .headline{font:500 clamp(2.25rem,3.9vw,3.5rem)/1.08 var(--serif);letter-spacing:-.02em;max-width:680px;text-wrap:balance}
+    .headline + p{margin-top:26px}
+    .product p{max-width:600px;line-height:1.85;font-weight:300;color:rgba(244,241,234,.74);text-wrap:pretty}
+    .product p + p{margin-top:1.1em}
+    .screens{position:relative}
+    .frame{position:relative;display:block;overflow:hidden;border-radius:14px;border:var(--rule);border-top-color:rgba(244,241,234,.28);background:#0e0d0b;box-shadow:0 60px 120px -40px rgba(0,0,0,.8)}
+    .frame img{display:block;width:100%;height:auto}
+    .glow::before{content:"";position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:82%;height:70%;background:radial-gradient(ellipse,rgba(244,241,234,.07),transparent 70%);pointer-events:none}
+    [data-rcols]{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+    [data-rphone]{width:100%;max-width:522px;margin-inline:auto;border-radius:42px}
+    #street-legal .glow::before{width:58%;height:76%}
+    .sk-screens{display:grid;grid-template-columns:minmax(0,1fr) 23%;gap:clamp(24px,3.8vw,56px);align-items:start;reading-flow:grid-rows}
+    .sk-screens a{cursor:zoom-in}
     .sk-phone{border-radius:14% / 6.45%}
-    .sk-mac{border-radius:14px}
     @media (width > 760px){
       .sk-phone{grid-area:1/2}
       .sk-mac{grid-area:1/1}
     }
-    @media (forced-colors:active){
-      .sk-frame:focus-visible{outline-color:Highlight}
+
+    .principles{padding-block:190px 110px}
+    .principles h2{margin-bottom:64px}
+    [data-rrow]{display:grid;grid-template-columns:1fr min(44%,420px);align-items:baseline;gap:48px;padding-block:44px;border-top:var(--rule)}
+    [data-rrow]:last-child{border-bottom:var(--rule)}
+    h3{font:500 2.125rem/1.12 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+    [data-rrow] p{font-size:1rem;line-height:1.8;font-weight:300;color:rgba(244,241,234,.7);text-wrap:pretty}
+    .story{padding-block:110px 170px}
+    .story [data-rgrid]{align-items:baseline;margin:0}
+    .story p{font:400 clamp(1.5rem,2.4vw,2.0625rem)/1.55 var(--serif);max-width:740px;letter-spacing:-.005em;color:rgba(244,241,234,.92);text-wrap:pretty}
+    .story p + p{margin-top:1.1em}
+    footer{border-top:var(--rule)}
+    [data-rfoot],.credits{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 26px}
+    [data-rfoot]{padding-block:22px max(22px,env(safe-area-inset-bottom))}
+    .colophon{gap:8px;font-size:17px;color:rgba(244,241,234,.8)}
+    .colophon span::before{margin:0 8px 3px 0}
+
+    @media (max-width:1179px){
+      [data-rbar]{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:10px}
+      .idx{min-height:52px;padding-block:10px}
     }
     @media (max-width:760px){
+      :root{--inset:22px}
+      #site-header{padding-block:9px}
+      [data-rprop]{margin-bottom:clamp(42px,8svh,74px)}
+      [data-rvert]{padding-block:80px 36px}
+      [data-rgrid]{grid-template-columns:minmax(0,1fr);gap:36px;margin-bottom:48px}
+      [data-rcols]{grid-template-columns:minmax(0,1fr)}
+      [data-rphone]{max-width:390px}
       .sk-screens{grid-template-columns:minmax(0,1fr);gap:40px}
-      .sk-phone{width:min(86%,320px);justify-self:center;transform:none !important}
-      #silverkeep [data-rgrid]{margin-bottom:44px !important}
+      .sk-phone{width:min(86%,320px);justify-self:center}
       .sk-mac{border-radius:7px}
+      #silverkeep [data-rgrid]{margin-bottom:44px}
+      .principles h2{margin-bottom:36px}
+      [data-rrow]{grid-template-columns:minmax(0,1fr);gap:14px;padding-block:36px}
+      .story{padding-bottom:86px}
+      [data-rfoot]{flex-direction:column;align-items:flex-start;gap:20px;padding-top:30px}
+      .credits{justify-content:flex-start;gap:6px 24px}
+      .credits > span{width:100%}
+    }
+    @media (max-width:619px){
+      [data-rbar]{grid-template-columns:minmax(0,1fr);row-gap:0}
+      .idx{min-height:54px;font-size:.71875rem}
+    }
+    @media (min-width:620px) and (max-width:1179px) and (max-height:450px){
+      #site-header{padding-block:9px}
+      [data-rhero]{padding-block:82px max(12px,env(safe-area-inset-bottom))}
+      [data-rprop]{margin-bottom:32px}
+      [data-rbar]{row-gap:0}
+      .idx{min-height:48px}
+    }
+    @media (max-width:359px){
+      :root{--inset:18px}
+      .mark{font-size:17px;gap:7px}
+      .lnk,.credits,.idx{font-size:.6875rem;letter-spacing:.08em}
+      [data-rprop]{font-size:min(2.625rem,18vw)}
+      .headline{font-size:2rem}
+      .headline,h3{hyphens:auto}
+    }
+    @media (prefers-reduced-motion:no-preference){
+      [data-reveal]:not(.pending,:focus-within){transition:opacity 1s cubic-bezier(.16,1,.3,1),transform 1s cubic-bezier(.16,1,.3,1)}
+      [data-reveal].pending:not(:focus-within){opacity:0;transform:translateY(28px)}
     }
     @media (prefers-reduced-motion:reduce){
-      [data-rprop],[data-rbar],[data-reveal],[data-parallax]{animation:none !important;opacity:1 !important;transform:none !important;transition:none !important}
-      #site-header{transition:none !important}
+      *,*::before,*::after{animation:none !important;transition:none !important}
+      [data-parallax]{transform:none !important}
+    }
+    @media (forced-colors:active){
+      a:focus-visible{outline-color:Highlight}
     }
   </style>
 </head>
 <body>
 
-<div style="position:fixed;inset:0;background-image:url(&quot;data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);opacity:0.03;pointer-events:none;z-index:60"></div>
+<div aria-hidden="true" style="position:fixed;inset:0;background-image:url(&quot;data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);opacity:0.03;pointer-events:none;z-index:60"></div>
 
-<header id="site-header" data-rhead style="position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:24px 44px;transition:transform 0.5s cubic-bezier(0.16,1,0.3,1),opacity 0.4s ease">
-  <div style="display:flex;align-items:center;gap:10px;font-family:'EB Garamond',Georgia,serif;font-size:19px;letter-spacing:-0.01em;color:#f4f1ea">
-    <span style="display:inline-flex;flex-direction:column;gap:2px"><span style="width:16px;height:3px;background:currentColor"></span><span style="width:16px;height:1px;background:currentColor"></span></span>
-    <span>Second <em>Act</em> Labs</span>
-  </div>
-  <a class="lnk" href="https://x.com/2ndActBuilder" target="_blank" rel="noopener" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.14em;color:rgba(244,241,234,0.55)">@2NDACTBUILDER ↗</a>
+<header id="site-header" data-rhead>
+  <div class="mark"><span>Second <em>Act</em> Labs</span></div>
+  <a class="lnk" href="https://x.com/2ndActBuilder" target="_blank" rel="noopener" aria-label="@2ndActBuilder on X">@2ndActBuilder <span aria-hidden="true">&nbsp;↗</span></a>
 </header>
 
-<section data-rhero style="position:relative;height:100vh;min-height:680px;overflow:hidden">
-  <canvas id="hero-field" style="position:absolute;inset:0;width:100%;height:100%;display:block"></canvas>
-  <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(11,10,9,0.35) 0%,rgba(11,10,9,0) 26%,rgba(11,10,9,0.72) 84%,#0b0a09 100%);pointer-events:none"></div>
-  <div data-rpad style="position:absolute;inset:0;max-width:1280px;margin:0 auto;padding:0 44px;display:flex;flex-direction:column;justify-content:flex-end">
-    <h1 data-rprop style="margin:0 0 min(19vh,190px);font-family:'Archivo',sans-serif;font-size:clamp(44px,7.4vw,124px);font-weight:500;letter-spacing:-0.045em;line-height:0.98;max-width:13ch;text-wrap:balance;opacity:0;animation:heroIn 1.4s cubic-bezier(0.16,1,0.3,1) 0.25s forwards">Software, taken personally.</h1>
-  </div>
-  <div data-rbar data-rpad style="position:absolute;left:0;right:0;bottom:0;max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;padding:22px 44px;opacity:0;animation:heroIn 1.4s cubic-bezier(0.16,1,0.3,1) 0.9s forwards">
-    <a class="idx" href="https://gencatalog.app" target="_blank" rel="noopener" style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:16px;border-top:1px solid rgba(244,241,234,0.14);font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.14em;color:rgba(244,241,234,0.62)"><span>GENCATALOG</span><span style="color:rgba(244,241,234,0.34)">SHIPPING</span></a>
-    <a class="idx" href="https://apps.apple.com/us/app/fieldnote-a-voice-journal/id6794043971" target="_blank" rel="noopener" style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:16px;border-top:1px solid rgba(244,241,234,0.14);font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.14em;color:rgba(244,241,234,0.62)"><span>FIELDNOTE</span><span style="color:rgba(244,241,234,0.34)">APP STORE</span></a>
-    <a class="idx" href="https://streetlegalnyc.com/" target="_blank" rel="noopener" style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:16px;border-top:1px solid rgba(244,241,234,0.14);font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.14em;color:rgba(244,241,234,0.62)"><span>STREET LEGAL</span><span style="color:rgba(244,241,234,0.34)">ON THE APP STORE</span></a>
-  </div>
-</section>
-
-<section data-rpad data-rvert style="position:relative;max-width:1280px;margin:0 auto;padding:170px 44px 60px">
-  <div data-reveal data-rgrid style="display:grid;grid-template-columns:300px 1fr;gap:64px;align-items:end;margin-bottom:72px">
-    <div style="display:flex;flex-direction:column;gap:11px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em">
-      <div style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(244,241,234,0.12);padding-bottom:11px"><span style="color:rgba(244,241,234,0.4)">NO.</span><span>01</span></div>
-      <div style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(244,241,234,0.12);padding-bottom:11px"><span style="color:rgba(244,241,234,0.4)">STATUS</span><span>AVAILABLE NOW</span></div>
-      <div style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(244,241,234,0.12);padding-bottom:11px"><span style="color:rgba(244,241,234,0.4)">PLATFORM</span><span>MAC · WINDOWS</span></div>
-      <div style="display:flex;justify-content:space-between;padding-bottom:2px"><span style="color:rgba(244,241,234,0.4)">PRICE</span><span>$99 / YEAR</span></div>
-    </div>
-    <div>
-      <div style="display:flex;align-items:center;gap:12px;margin-bottom:22px">
-        <span style="display:inline-flex;flex-direction:column;gap:2px;color:rgba(244,241,234,0.55)"><span style="width:14px;height:3px;background:currentColor"></span><span style="width:14px;height:1px;background:currentColor"></span></span>
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.24em;color:rgba(244,241,234,0.45)">GENCATALOG</span>
-      </div>
-      <h2 style="margin:0;font-family:'EB Garamond',Georgia,serif;font-size:clamp(36px,3.9vw,56px);font-weight:500;letter-spacing:-0.02em;line-height:1.08;max-width:640px;text-wrap:pretty">A permanent memory for AI creation.</h2>
-      <p style="margin:26px 0 0;font-size:16px;font-weight:300;line-height:1.85;color:rgba(244,241,234,0.62);max-width:560px;text-wrap:pretty">GenCatalog keeps what your AI tools leave behind: every image, video, prompt, and setting, across the platforms you use. Everything lives in one searchable library on your own disk, so the work you made months ago is as usable as the work you made today.</p>
-      <a class="ulnk" href="https://gencatalog.app" target="_blank" rel="noopener" style="display:inline-block;margin-top:34px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.16em;color:#f4f1ea;border-bottom:1px solid rgba(244,241,234,0.35);padding-bottom:6px">GENCATALOG.APP ↗</a>
-    </div>
-  </div>
-  <div data-reveal style="position:relative">
-    <div style="position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:82%;height:70%;background:radial-gradient(ellipse,rgba(244,241,234,0.07),transparent 70%);pointer-events:none"></div>
-    <div data-parallax="0.05" style="position:relative;border-radius:14px;border:1px solid rgba(244,241,234,0.14);border-top-color:rgba(244,241,234,0.28);background:#0e0d0b;box-shadow:0 60px 120px -40px rgba(0,0,0,0.8);overflow:hidden">
-      <img src="assets/gencatalog-library.webp" alt="GenCatalog — library view" style="display:block;width:100%;height:auto">
-    </div>
+<main>
+<section data-rhero>
+  <canvas id="hero-field" aria-hidden="true"></canvas>
+  <div data-rpad>
+    <h1 data-rprop>Software, taken personally.</h1>
+    <nav data-rbar aria-label="Products">
+      <a class="idx" href="https://gencatalog.app/" target="_blank" rel="noopener"><span>GENCATALOG</span> <span>AI CREATIVE LIBRARY <span aria-hidden="true">↗</span></span></a>
+      <a class="idx" href="https://fieldnotejournal.com/" target="_blank" rel="noopener"><span>FIELDNOTE</span> <span>VOICE JOURNAL <span aria-hidden="true">↗</span></span></a>
+      <a class="idx" href="https://streetlegalnyc.com/" target="_blank" rel="noopener"><span>STREET LEGAL</span> <span>NYC PARKING <span aria-hidden="true">↗</span></span></a>
+      <a class="idx" href="https://www.getsilverkeep.com/" target="_blank" rel="noopener"><span>SILVERKEEP</span> <span>PRIVATE PHOTO VAULT <span aria-hidden="true">↗</span></span></a>
+    </nav>
   </div>
 </section>
 
-<section data-rpad data-rvert style="position:relative;max-width:1280px;margin:0 auto;padding:170px 44px 60px">
-  <div data-reveal data-rgrid style="display:grid;grid-template-columns:300px 1fr;gap:64px;align-items:end;margin-bottom:72px">
-    <div style="display:flex;flex-direction:column;gap:11px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em">
-      <div style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(244,241,234,0.12);padding-bottom:11px"><span style="color:rgba(244,241,234,0.4)">NO.</span><span>02</span></div>
-      <div style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(244,241,234,0.12);padding-bottom:11px"><span style="color:rgba(244,241,234,0.4)">STATUS</span><span style="display:flex;align-items:center;gap:8px"><span style="width:5px;height:5px;border-radius:50%;background:#f4f1ea;animation:pulseDot 2.4s ease-in-out infinite"></span>AVAILABLE NOW</span></div>
-      <div style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(244,241,234,0.12);padding-bottom:11px"><span style="color:rgba(244,241,234,0.4)">CAPTURE</span><span>APPLE WATCH</span></div>
-      <div style="display:flex;justify-content:space-between;padding-bottom:2px"><span style="color:rgba(244,241,234,0.4)">GET IT ON</span><span>APP STORE</span></div>
-    </div>
+<section data-rpad data-rvert class="product" id="gencatalog" aria-labelledby="gencatalog-name">
+  <div data-reveal data-rgrid>
+    <dl>
+      <div><dt>No.</dt><dd>01</dd></div>
+      <div><dt>Status</dt><dd>Available now</dd></div>
+      <div><dt>Desktop</dt><dd>Mac · Windows</dd></div>
+      <div><dt>Desktop plan</dt><dd>$99 / year</dd></div>
+      <div><dt>Companion</dt><dd>iPhone · iPad</dd></div>
+    </dl>
     <div>
-      <div style="display:flex;align-items:center;gap:12px;margin-bottom:22px">
-        <span style="display:inline-flex;flex-direction:column;gap:2px;color:rgba(244,241,234,0.55)"><span style="width:14px;height:3px;background:currentColor"></span><span style="width:14px;height:1px;background:currentColor"></span></span>
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.24em;color:rgba(244,241,234,0.45)">FIELDNOTE</span>
-      </div>
-      <h2 style="margin:0;font-family:'EB Garamond',Georgia,serif;font-size:clamp(36px,3.9vw,56px);font-weight:500;letter-spacing:-0.02em;line-height:1.08;max-width:680px;text-wrap:pretty">A voice journal that lets the phone stay home.</h2>
-      <p style="margin:26px 0 0;font-size:16px;font-weight:300;line-height:1.85;color:rgba(244,241,234,0.62);max-width:560px;text-wrap:pretty">Speak into your watch on a walk. Come home to searchable Pages, with brief Notes drawn from your own words. The recording, transcription, and reflection stay on your devices. No account. No cloud processing.</p>
-      <div style="display:flex;flex-wrap:wrap;gap:20px;margin-top:34px">
-        <a class="ulnk" href="https://apps.apple.com/us/app/fieldnote-a-voice-journal/id6794043971" target="_blank" rel="noopener" style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.16em;color:#f4f1ea;border-bottom:1px solid rgba(244,241,234,0.35);padding-bottom:6px">DOWNLOAD ON THE APP STORE ↗</a>
-        <a class="ulnk" href="https://fieldnotejournal.com/" target="_blank" rel="noopener" style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.16em;color:#f4f1ea;border-bottom:1px solid rgba(244,241,234,0.35);padding-bottom:6px">FIELDNOTEJOURNAL.COM ↗</a>
+      <h2 class="headline"><span class="product-name" id="gencatalog-name">GenCatalog</span> A permanent memory for AI creation.</h2>
+      <p>You made something extraordinary six months ago. Which platform was it on? What was the prompt? What settings did you use?</p>
+      <p>GenCatalog brings your AI images, videos, available prompts and generation details together in one searchable library on your own computer. So you can pick up where inspiration left off.</p>
+      <div class="links">
+        <a class="ulnk" href="https://gencatalog.app/" target="_blank" rel="noopener">GENCATALOG.APP <span aria-hidden="true">&nbsp;↗</span></a>
       </div>
     </div>
   </div>
-  <div data-reveal data-rcols style="position:relative;display:grid;grid-template-columns:1fr 1fr;gap:28px">
-    <div data-parallax="0.045" style="position:relative;border-radius:14px;border:1px solid rgba(244,241,234,0.14);border-top-color:rgba(244,241,234,0.28);background:#0e0d0b;box-shadow:0 60px 120px -40px rgba(0,0,0,0.8);overflow:hidden">
-      <img src="assets/fieldnote-watch.png" alt="Fieldnote — watch capture" style="display:block;width:100%;height:auto">
-    </div>
-    <div data-parallax="0.08" style="position:relative;border-radius:14px;border:1px solid rgba(244,241,234,0.14);border-top-color:rgba(244,241,234,0.28);background:#0e0d0b;box-shadow:0 60px 120px -40px rgba(0,0,0,0.8);overflow:hidden">
-      <img src="assets/fieldnote-page-note.png" alt="A Fieldnote Page with a brief Note above the complete original words" style="display:block;width:100%;height:auto">
+  <div data-reveal class="screens glow">
+    <div class="frame" data-parallax="0.05">
+      <img loading="lazy" width="5120" height="2704" src="assets/gencatalog-library.webp" alt="GenCatalog’s desktop library with a grid of AI creations, search filters and details for the selected image.">
     </div>
   </div>
 </section>
 
-<section data-rpad data-rvert style="position:relative;max-width:1280px;margin:0 auto;padding:170px 44px 60px">
-  <div data-reveal data-rgrid style="display:grid;grid-template-columns:300px 1fr;gap:64px;align-items:end;margin-bottom:72px">
-    <div style="display:flex;flex-direction:column;gap:11px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em">
-      <div style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(244,241,234,0.12);padding-bottom:11px"><span style="color:rgba(244,241,234,0.4)">NO.</span><span>03</span></div>
-      <div style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(244,241,234,0.12);padding-bottom:11px"><span style="color:rgba(244,241,234,0.4)">STATUS</span><span style="display:flex;align-items:center;gap:8px"><span style="width:5px;height:5px;border-radius:50%;background:#f4f1ea;animation:pulseDot 2.4s ease-in-out infinite"></span>ON THE APP STORE</span></div>
-      <div style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(244,241,234,0.12);padding-bottom:11px"><span style="color:rgba(244,241,234,0.4)">PLATFORM</span><span>IPHONE</span></div>
-      <div style="display:flex;justify-content:space-between;padding-bottom:2px"><span style="color:rgba(244,241,234,0.4)">COVERAGE</span><span>NYC</span></div>
-    </div>
+<section data-rpad data-rvert class="product" id="fieldnote" aria-labelledby="fieldnote-name">
+  <div data-reveal data-rgrid>
+    <dl>
+      <div><dt>No.</dt><dd>02</dd></div>
+      <div><dt>Status</dt><dd class="available">Available now</dd></div>
+      <div><dt>Capture</dt><dd>Apple Watch</dd></div>
+      <div><dt>Journal</dt><dd>iPhone</dd></div>
+    </dl>
     <div>
-      <div style="display:flex;align-items:center;gap:12px;margin-bottom:22px">
-        <span style="display:inline-flex;flex-direction:column;gap:2px;color:rgba(244,241,234,0.55)"><span style="width:14px;height:3px;background:currentColor"></span><span style="width:14px;height:1px;background:currentColor"></span></span>
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.24em;color:rgba(244,241,234,0.45)">STREET LEGAL</span>
+      <h2 class="headline"><span class="product-name" id="fieldnote-name">Fieldnote</span> A voice journal that lets the phone stay home.</h2>
+      <p>Speak into your Apple Watch on a walk. When you come home, your iPhone transcribes the recording into a searchable journal. With Apple Intelligence, Fieldnote can add a short reflection drawn from your own words. It all happens on your devices. No Fieldnote account. No cloud processing.</p>
+      <div class="links">
+        <a class="ulnk" href="https://apps.apple.com/us/app/fieldnote-a-voice-journal/id6794043971" target="_blank" rel="noopener" aria-label="Download on the App Store: Fieldnote">DOWNLOAD ON THE APP STORE <span aria-hidden="true">&nbsp;↗</span></a>
+        <a class="ulnk" href="https://fieldnotejournal.com/" target="_blank" rel="noopener">FIELDNOTEJOURNAL.COM <span aria-hidden="true">&nbsp;↗</span></a>
       </div>
-      <h2 style="margin:0;font-family:'EB Garamond',Georgia,serif;font-size:clamp(36px,3.9vw,56px);font-weight:500;letter-spacing:-0.02em;line-height:1.08;max-width:680px;text-wrap:pretty">Know where you can park. Know until when.</h2>
-      <p style="margin:26px 0 0;font-size:16px;font-weight:300;line-height:1.85;color:rgba(244,241,234,0.62);max-width:680px;text-wrap:pretty">Pick a curb and Street Legal tells you whether you can park there, why, and when you’ll have to move. Planning ahead? Set your arrival and departure to find nearby spots that work for your stay. Every answer starts with the posted signs and is checked against the city’s enforcement data. When the data isn’t good enough to know, Street Legal says so.</p>
-      <a class="ulnk" href="https://apps.apple.com/us/app/street-legal-nyc-parking/id6798814534" target="_blank" rel="noopener" style="display:inline-block;margin-top:34px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.16em;color:#f4f1ea;border-bottom:1px solid rgba(244,241,234,0.35);padding-bottom:6px">DOWNLOAD ON THE APP STORE ↗</a>
     </div>
   </div>
-  <div data-reveal style="position:relative;display:flex;justify-content:center">
-    <div style="position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:58%;height:76%;background:radial-gradient(ellipse,rgba(244,241,234,0.07),transparent 70%);pointer-events:none"></div>
-    <div data-rphone data-parallax="0.05" style="position:relative;width:100%;max-width:520px;border-radius:42px;border:1px solid rgba(244,241,234,0.14);border-top-color:rgba(244,241,234,0.28);background:#0e0d0b;box-shadow:0 60px 120px -40px rgba(0,0,0,0.8);overflow:hidden">
-      <img src="assets/street-legal-parked.png?v=20260813" alt="Street Legal showing curb parking rules in Manhattan and a street-cleaning warning" style="display:block;width:100%;height:auto">
+  <div data-reveal data-rcols class="screens">
+    <div class="frame" data-parallax="0.045">
+      <img loading="lazy" width="1600" height="1200" src="assets/fieldnote-watch.png" alt="Fieldnote on Apple Watch showing the record button and a recording in progress.">
+    </div>
+    <div class="frame" data-parallax="0.08">
+      <img loading="lazy" width="1200" height="1500" src="assets/fieldnote-page-note.png" alt="A Fieldnote journal entry on iPhone with a short note above the full transcript.">
     </div>
   </div>
 </section>
 
-<section data-rpad data-rvert id="silverkeep" aria-labelledby="silverkeep-name" style="position:relative;max-width:1280px;margin:0 auto;padding:170px 44px 60px">
-  <div data-reveal data-rgrid style="display:grid;grid-template-columns:300px 1fr;gap:64px;align-items:end;margin-bottom:72px">
-    <div style="display:flex;flex-direction:column;gap:11px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em">
-      <div style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(244,241,234,0.12);padding-bottom:11px"><span style="color:rgba(244,241,234,0.55)">NO.</span><span>04</span></div>
-      <div style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(244,241,234,0.12);padding-bottom:11px"><span style="color:rgba(244,241,234,0.55)">STATUS</span><span style="text-transform:uppercase">In the Lab</span></div>
-      <div style="display:flex;justify-content:space-between;padding-bottom:2px"><span style="color:rgba(244,241,234,0.55)">PLATFORM</span><span>IPHONE · MAC</span></div>
-    </div>
+<section data-rpad data-rvert class="product" id="street-legal" aria-labelledby="street-legal-name">
+  <div data-reveal data-rgrid>
+    <dl>
+      <div><dt>No.</dt><dd>03</dd></div>
+      <div><dt>Status</dt><dd class="available">On the App Store</dd></div>
+      <div><dt>Platform</dt><dd>iPhone</dd></div>
+      <div><dt>Coverage</dt><dd>NYC</dd></div>
+    </dl>
     <div>
-      <div style="display:flex;align-items:center;gap:12px;margin-bottom:22px">
-        <span style="display:inline-flex;flex-direction:column;gap:2px;color:rgba(244,241,234,0.55)"><span style="width:14px;height:3px;background:currentColor"></span><span style="width:14px;height:1px;background:currentColor"></span></span>
-        <span id="silverkeep-name" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.24em;color:rgba(244,241,234,0.6);text-transform:uppercase">Silverkeep</span>
+      <h2 class="headline"><span class="product-name" id="street-legal-name">Street Legal</span> Can I park here?<br>And for how long?</h2>
+      <p>Pick a curb in New York City. See whether you can park there, what the signs mean, and when you’ll need to move. Planning ahead? Find nearby curbs whose rules work for your entire stay. When the city’s data can’t give you a reliable answer, Street Legal tells you.</p>
+      <div class="links">
+        <a class="ulnk" href="https://apps.apple.com/us/app/street-legal-nyc-parking/id6798814534" target="_blank" rel="noopener" aria-label="Download on the App Store: Street Legal">DOWNLOAD ON THE APP STORE <span aria-hidden="true">&nbsp;↗</span></a>
+        <a class="ulnk" href="https://streetlegalnyc.com/" target="_blank" rel="noopener">STREETLEGALNYC.COM <span aria-hidden="true">&nbsp;↗</span></a>
       </div>
-      <h2 style="margin:0;font-family:'EB Garamond',Georgia,serif;font-size:clamp(36px,3.9vw,56px);font-weight:500;letter-spacing:-0.02em;line-height:1.08;max-width:680px;text-wrap:balance">A better home for your private photos.</h2>
-      <p style="margin:26px 0 0;font-size:16px;font-weight:300;line-height:1.85;color:rgba(244,241,234,0.79);max-width:680px;text-wrap:balance">Silverkeep combines the privacy of an encrypted vault with the ease of a photo library. Organize years of photos and videos with tags and collections. Find one in thousands. Keep your iPhone and Mac in sync <span style="white-space:nowrap">through iCloud.</span></p>
-      <a class="ulnk" href="https://www.getsilverkeep.com" target="_blank" rel="noopener" style="display:inline-block;margin-top:34px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.16em;color:#f4f1ea;border-bottom:1px solid rgba(244,241,234,0.35);padding-bottom:6px">WWW.GETSILVERKEEP.COM ↗</a>
     </div>
   </div>
-  <div data-reveal class="sk-screens">
-    <a class="sk-frame sk-phone" data-parallax="0.045" href="assets/silverkeep-covers.webp">
-      <img loading="lazy" width="1206" height="2622" src="assets/silverkeep-covers.webp" alt="Silverkeep on iPhone with collection names and counts on the cover photos, including Alpine and Summer.">
+  <div data-reveal class="screens glow">
+    <div class="frame" data-rphone data-parallax="0.05">
+      <img loading="lazy" width="806" height="1738" src="assets/street-legal-parked.png?v=20260813" alt="Street Legal showing curb parking rules in Manhattan and a street-cleaning warning.">
+    </div>
+  </div>
+</section>
+
+<section data-rpad data-rvert class="product" id="silverkeep" aria-labelledby="silverkeep-name">
+  <div data-reveal data-rgrid>
+    <dl>
+      <div><dt>No.</dt><dd>04</dd></div>
+      <div><dt>Status</dt><dd>In the Lab</dd></div>
+      <div><dt>Platform</dt><dd>iPhone · Mac</dd></div>
+    </dl>
+    <div>
+      <h2 class="headline"><span class="product-name" id="silverkeep-name">Silverkeep</span> Everything a photo vault should be.</h2>
+      <p>What started as a few private photos became a few thousand. Silverkeep gives them the protection of an encrypted vault and the organization of a full-featured photo library. Browse, search and organize your private collection on iPhone and Mac.</p>
+      <div class="links">
+        <a class="ulnk" href="https://www.getsilverkeep.com/" target="_blank" rel="noopener">GETSILVERKEEP.COM <span aria-hidden="true">&nbsp;↗</span></a>
+      </div>
+    </div>
+  </div>
+  <div data-reveal class="screens sk-screens">
+    <a class="frame sk-phone" data-parallax="0.045" href="assets/silverkeep-covers.webp" aria-label="Enlarge Silverkeep collections on iPhone">
+      <img loading="lazy" width="1206" height="2622" src="assets/silverkeep-covers.webp" alt="Silverkeep on iPhone with collection names and photo counts over the Alpine and Summer covers.">
     </a>
-    <a class="sk-frame sk-mac" href="assets/silverkeep-mac-library.webp">
-      <img loading="lazy" width="2720" height="1844" src="assets/silverkeep-mac-library.webp" alt="Silverkeep on Mac with four photos selected in a sample library of 2,087 items. The sidebar shows tags, collections, and sync on.">
+    <a class="frame sk-mac" href="assets/silverkeep-mac-library.webp" aria-label="Enlarge the Silverkeep library on Mac">
+      <img loading="lazy" width="2720" height="1844" src="assets/silverkeep-mac-library.webp" alt="Silverkeep on Mac with four photos selected in a sample library and tags and collections in the sidebar.">
     </a>
   </div>
 </section>
 
-<section data-rpad data-rvert style="position:relative;max-width:1280px;margin:0 auto;padding:190px 44px 110px">
-  <div data-reveal style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.24em;color:rgba(244,241,234,0.45);margin-bottom:64px">HOW THINGS ARE MADE HERE</div>
-  <div data-reveal data-rrow style="display:flex;justify-content:space-between;align-items:baseline;gap:48px;padding:44px 0;border-top:1px solid rgba(244,241,234,0.12)">
-    <h3 style="margin:0;font-family:'EB Garamond',Georgia,serif;font-size:34px;font-weight:500;letter-spacing:-0.02em">Private by <em>architecture</em>.</h3>
-    <p style="margin:0;font-size:15px;font-weight:300;line-height:1.8;color:rgba(244,241,234,0.55);width:380px;text-wrap:pretty">Your data lives on your machine. The software comes to it — never the reverse.</p>
+<section data-rpad data-rvert class="principles" aria-labelledby="principles-heading">
+  <h2 data-reveal class="label" id="principles-heading">How things are made here</h2>
+  <div data-reveal data-rrow>
+    <h3>Private by <em>architecture</em>.</h3>
+    <p>Your data belongs to you. We build our software around that principle, from where your files live to how they’re processed.</p>
   </div>
-  <div data-reveal data-rrow style="display:flex;justify-content:space-between;align-items:baseline;gap:48px;padding:44px 0;border-top:1px solid rgba(244,241,234,0.12)">
-    <h3 style="margin:0;font-family:'EB Garamond',Georgia,serif;font-size:34px;font-weight:500;letter-spacing:-0.02em">Small on <em>purpose</em>.</h3>
-    <p style="margin:0;font-size:15px;font-weight:300;line-height:1.8;color:rgba(244,241,234,0.55);width:380px;text-wrap:pretty">One person builds the products. Small enough to care about every detail.</p>
+  <div data-reveal data-rrow>
+    <h3>Small on <em>purpose</em>.</h3>
+    <p>One person designs, builds and supports these products. When you send feedback, it reaches the person who can do something about it.</p>
   </div>
-  <div data-reveal data-rrow style="display:flex;justify-content:space-between;align-items:baseline;gap:48px;padding:44px 0;border-top:1px solid rgba(244,241,234,0.12);border-bottom:1px solid rgba(244,241,234,0.12)">
-    <h3 style="margin:0;font-family:'EB Garamond',Georgia,serif;font-size:34px;font-weight:500;letter-spacing:-0.02em">Details have to earn their <em>place</em>.</h3>
-    <p style="margin:0;font-size:15px;font-weight:300;line-height:1.8;color:rgba(244,241,234,0.55);width:380px;text-wrap:pretty">If it doesn’t make the product clearer, better, or more useful, it doesn’t belong.</p>
+  <div data-reveal data-rrow>
+    <h3>Details have to earn their <em>place</em>.</h3>
+    <p>If it doesn’t make the product clearer, better, or more useful, it doesn’t belong.</p>
   </div>
 </section>
 
-<section data-rpad data-rvert style="position:relative;max-width:1280px;margin:0 auto;padding:110px 44px 170px">
-  <div data-reveal data-rgrid style="display:grid;grid-template-columns:300px 1fr;gap:64px">
-    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.24em;color:rgba(244,241,234,0.45)">THE SECOND ACT</div>
+<section data-rpad data-rvert class="story" aria-labelledby="story-heading">
+  <div data-reveal data-rgrid>
+    <h2 class="label" id="story-heading">The Second Act</h2>
     <div>
-      <p style="margin:0;font-family:'EB Garamond',Georgia,serif;font-size:clamp(24px,2.4vw,33px);font-weight:400;line-height:1.6;letter-spacing:-0.005em;max-width:760px;color:rgba(244,241,234,0.9);text-wrap:pretty">My first act was spent finding and backing other people’s ideas: A&amp;R, venture capital, startups. My second act began in my 40s: finally building my own.</p>
+      <p>My first act was spent finding and backing other people’s ideas. First in music, then in venture capital and startups.</p>
+      <p>Somewhere in my forties, I decided it was time to start building my own.</p>
+      <p>Every product here began with something I wanted to exist. I hope you find something here you wanted, too.</p>
     </div>
   </div>
 </section>
+</main>
 
-<footer style="border-top:1px solid rgba(244,241,234,0.1)">
-  <div data-rpad data-rfoot style="max-width:1280px;margin:0 auto;padding:30px 44px;display:flex;justify-content:space-between;align-items:center">
-    <div style="display:inline-flex;align-items:center;gap:8px;font-family:'EB Garamond',Georgia,serif;font-size:17px;color:rgba(244,241,234,0.75)">Built by <span style="display:inline-flex;flex-direction:column;gap:2px"><span style="width:14px;height:3px;background:currentColor"></span><span style="width:14px;height:1px;background:currentColor"></span></span> Second <em>Act</em> Labs</div>
-    <div style="display:flex;align-items:center;gap:26px">
-      <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.14em;color:rgba(244,241,234,0.4)">© 2026 SECOND ACT LABS</span>
-      <a class="lnk" href="https://x.com/2ndActBuilder" target="_blank" rel="noopener" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.14em;color:rgba(244,241,234,0.4)">@2NDACTBUILDER ON X ↗</a>
+<footer>
+  <div data-rpad data-rfoot>
+    <div class="colophon">Built by <span>Second <em>Act</em> Labs</span></div>
+    <div class="credits">
+      <span>© 2026 Second Act Labs</span>
+      <a class="lnk" href="mailto:support@secondactlabs.com">Get in touch <span aria-hidden="true">&nbsp;↗</span></a>
+      <a class="lnk" href="https://x.com/2ndActBuilder" target="_blank" rel="noopener">@2ndActBuilder on X <span aria-hidden="true">&nbsp;↗</span></a>
     </div>
   </div>
 </footer>
 
 <script>
 (function () {
-  // Hero contour field
-  var canvas = document.getElementById('hero-field');
-  var ctx = canvas.getContext('2d');
-  var dpr = Math.min(window.devicePixelRatio || 1, 2);
-  var W = 0, H = 0, t = 0;
-  var mouse = { x: -9999, y: -9999 };
-  var ENERGY = 0.6;
-  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const canvas = document.getElementById('hero-field');
+  const ctx = canvas.getContext('2d');
+  const mouse = { x: -9999, y: -9999 };
+  const ENERGY = 0.6;
+  let W = 0, H = 0, t = 0, frame = 0, previous = 0;
+  let inView = true;
+
   function fit() {
-    var r = canvas.getBoundingClientRect();
-    canvas.width = r.width * dpr; canvas.height = r.height * dpr;
-    W = r.width; H = r.height;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = canvas.clientWidth;
+    H = canvas.clientHeight;
+    canvas.width = W * dpr;
+    canvas.height = H * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    draw();
   }
-  fit();
-  window.addEventListener('resize', fit);
-  window.addEventListener('mousemove', function (e) {
-    var r = canvas.getBoundingClientRect();
-    mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top;
-  });
   function draw() {
-    t += 0.0045 * (0.4 + ENERGY);
     ctx.clearRect(0, 0, W, H);
     var rows = 42, pad = H * 0.14;
     for (var i = 0; i < rows; i++) {
@@ -290,56 +402,114 @@
       ctx.lineWidth = 1;
       ctx.stroke();
     }
-    if (!reduceMotion) requestAnimationFrame(draw);
   }
-  draw();
 
-  // Header: hide on scroll down, reappear on scroll up
-  var header = document.getElementById('site-header');
-  var lastY = window.pageYOffset || 0, hidden = false;
-  window.addEventListener('scroll', function () {
-    var y = window.pageYOffset || 0;
-    var dy = y - lastY;
-    if (Math.abs(dy) < 6) return;
-    var wantHidden = dy > 0 && y > 120;
-    if (wantHidden !== hidden) {
-      hidden = wantHidden;
-      header.style.transform = hidden ? 'translateY(-140%)' : 'none';
-      header.style.opacity = hidden ? '0' : '1';
+  function tick(now) {
+    frame = requestAnimationFrame(tick);
+    // Keep the original 60 Hz pace on high-refresh displays.
+    const elapsed = now - previous;
+    if (previous && elapsed < 1000 / 60 - 1) return;
+    if (previous) t += Math.min(elapsed, 64) * 0.00027;
+    previous = now;
+    draw();
+  }
+  function animate() {
+    cancelAnimationFrame(frame);
+    previous = 0;
+    if (inView && !document.hidden && !motion.matches) {
+      frame = requestAnimationFrame(tick);
     }
+  }
+  if (ctx) {
+    fit();
+    new ResizeObserver(fit).observe(canvas);
+    new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting;
+      animate();
+    }).observe(canvas);
+    document.addEventListener('visibilitychange', animate);
+    motion.addEventListener('change', () => {
+      mouse.x = mouse.y = -9999;
+      draw();
+      animate();
+    });
+    window.addEventListener('mousemove', event => {
+      if (!inView || motion.matches) return;
+      mouse.x = event.clientX;
+      mouse.y = event.clientY + window.scrollY;
+    });
+  }
+
+  // Keep the masthead reachable when tabbing back up the page.
+  const header = document.getElementById('site-header');
+  let lastY = window.scrollY;
+  function updateHeader() {
+    const y = Math.max(0, window.scrollY);
+    header.classList.toggle('scrolled', y > 40);
+    if (y > 120 && Math.abs(y - lastY) < 6) return;
+    header.classList.toggle('hidden', y > 120 && y > lastY);
     lastY = y;
-  }, { passive: true });
+  }
 
-  // Scroll reveals
-  var els = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
-  els.forEach(function (el) {
-    var r = el.getBoundingClientRect();
-    if (r.top > window.innerHeight * 0.92) {
-      el.style.opacity = '0';
-      el.style.transform = 'translateY(28px)';
-    }
-    el.style.transition = 'opacity 1s cubic-bezier(0.16,1,0.3,1), transform 1s cubic-bezier(0.16,1,0.3,1)';
-  });
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) {
-      if (en.isIntersecting) { en.target.style.opacity = '1'; en.target.style.transform = 'none'; io.unobserve(en.target); }
+  // Reveal once, including when a link inside the section receives focus.
+  if (!motion.matches && 'IntersectionObserver' in window) {
+    const reveal = new IntersectionObserver(entries => {
+      for (const { target, isIntersecting } of entries) {
+        if (isIntersecting) {
+          target.classList.remove('pending');
+          reveal.unobserve(target);
+        }
+      }
     });
-  }, { threshold: 0.12 });
-  els.forEach(function (el) { io.observe(el); });
+    for (const element of document.querySelectorAll('[data-reveal]')) {
+      if (element.getBoundingClientRect().top > window.innerHeight * .92) {
+        element.classList.add('pending');
+        reveal.observe(element);
+      }
+    }
+  }
 
-  // Gentle parallax on framed media
-  var pEls = Array.prototype.slice.call(document.querySelectorAll('[data-parallax]'));
-  function onScroll() {
-    var vh = window.innerHeight;
-    pEls.forEach(function (el) {
-      var f = parseFloat(el.getAttribute('data-parallax')) || 0.05;
-      var r = el.getBoundingClientRect();
-      var off = (r.top + r.height / 2 - vh / 2) * -f;
-      el.style.transform = 'translateY(' + off.toFixed(1) + 'px)';
+  // Measure the stationary group, so offsets never feed back into the next scroll.
+  const groups = Array.from(document.querySelectorAll('.screens'), group => ({
+    group, frames: group.querySelectorAll('[data-parallax]')
+  }));
+  function updatePage() {
+    updateHeader();
+    if (motion.matches) return;
+    const offsets = groups.map(({ group }) => {
+      const bounds = group.getBoundingClientRect();
+      return (window.innerHeight - bounds.height) / 2 - bounds.top;
+    });
+    groups.forEach(({ frames }, i) => {
+      for (const el of frames) {
+        const y = Math.max(-28, Math.min(28, offsets[i] * Number(el.dataset.parallax)));
+        el.style.transform = 'translateY(' + y.toFixed(1) + 'px)';
+      }
     });
   }
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  window.addEventListener('scroll', updatePage, { passive: true });
+  window.addEventListener('resize', updatePage);
+  window.addEventListener('pageshow', updatePage);
+  motion.addEventListener('change', updatePage);
+  updatePage();
+
+  // The native image viewer supports pinch zoom and Back. Restore keyboard focus
+  // on browsers that reload the page instead of resuming it from memory.
+  const shots = document.querySelectorAll('.sk-screens a');
+  shots.forEach((link, index) => {
+    link.addEventListener('click', event => {
+      if (event.detail === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+        history.replaceState({ ...history.state, studioShot: index }, '');
+      }
+    });
+  });
+  window.addEventListener('pageshow', () => {
+    const { studioShot, ...state } = history.state || {};
+    if (shots[studioShot]) {
+      shots[studioShot].focus({ preventScroll: true });
+      history.replaceState(state, '');
+    }
+  });
 })();
 </script>
 </body>

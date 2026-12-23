@@ -107,4 +107,4 @@ if (failures.length > 0) {
   process.exit(1);
 }
 
-console.log(`Verified Second Act Labs ${contract.identity}: required identity, three-product hero, Silverkeep lab preview, machine-readable copy, and ${Object.keys(contract.identityAssetSha256).length} pinned identity assets.`);
+console.log(`Verified Second Act Labs ${contract.identity}: required identity, four-product hero, Silverkeep lab preview, machine-readable copy, and ${Object.keys(contract.identityAssetSha256).length} pinned identity assets.`);
