@@ -79,7 +79,9 @@ if (streetLegal < 0 || html.indexOf('id="silverkeep"') < streetLegal || !lab.inc
 }
 for (const shot of ['covers', 'mac-library']) {
   const asset = 'assets/silverkeep-' + shot + '.webp';
-  if (!lab.includes('src="' + asset + '"') || !lab.includes('href="' + asset + '"') ||
+  // Both references must use the same reviewed revision, even for returning visitors.
+  const url = shot === 'mac-library' ? asset + '?v=20261227' : asset;
+  if (!lab.includes('src="' + url + '"') || !lab.includes('href="' + url + '"') ||
       !existsSync(resolve(repoRoot, asset)) || !statSync(resolve(repoRoot, asset)).size) {
     fail('Missing Silverkeep screenshot ' + asset);
   }
