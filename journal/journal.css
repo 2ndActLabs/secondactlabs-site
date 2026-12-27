@@ -84,3 +84,13 @@ dialog nav button{margin:0;min-width:66px;justify-content:center}
 .viewer img{width:min(var(--width),96vw);max-height:calc(94dvh - 44px);cursor:zoom-in}
 .viewer.zoom img{width:max(var(--width),175vw);max-height:none;max-width:none;cursor:zoom-out}
 .viewer.zoom{max-width:min(96vw,1600px)}
+
+/* Use the index margins for the invitation and the column of type for the postscript. */
+.index{padding-bottom:clamp(36px,5vw,70px)}
+.journal-letter{max-width:1368px;margin-inline:auto;padding-inline:var(--pad)}
+.postscript{max-width:calc(665px + 2 * var(--pad));margin-top:clamp(66px,8vw,112px)}
+.postscript .letter{grid-template-columns:minmax(0,1fr);padding-block:clamp(44px,6vw,72px);row-gap:22px;border-bottom:var(--line)}
+.postscript .letter h2{font-size:clamp(2.35rem,5vw,3.5rem)}
+.postscript .letter form{max-width:560px}
+.end{margin-block:22px clamp(56px,7vw,90px)}
+#first-light{scroll-margin-top:36px}
