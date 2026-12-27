@@ -77,34 +77,6 @@
     });
   }
 })();
-const reduce=matchMedia('(prefers-reduced-motion: reduce)');
-for(const video of document.querySelectorAll('video')){
-  const button=video.closest('figure').querySelector('button');
-  let automatic=true, visible=false;
-  function label(){
-    button.textContent=video.ended?'↻ Replay':video.paused?'▷ Play':'Ⅱ Pause';
-  }
-  function play(){
-    video.play().catch(error=>{
-      if(error.name!=='AbortError'){video.controls=true;label()}
-    })
-  }
-  function update(){
-    if(!visible||document.hidden)video.pause();
-    else if(automatic&&!reduce.matches&&!video.ended)play();
-  }
-  new IntersectionObserver(([entry])=>{
-    visible=entry.intersectionRatio>=.45;update()
-  },{threshold:[0,.45]}).observe(video);
-  document.addEventListener('visibilitychange',update);
-  reduce.addEventListener('change',()=>{if(reduce.matches)video.pause();else update()});
-  button.onclick=()=>{
-    automatic=false;
-    if(video.paused){if(video.ended)video.currentTime=0;play()}else video.pause();
-  };
-  ['play','pause','ended'].forEach(e=>video.addEventListener(e,label));
-  video.controls=false;button.hidden=false;label();
-}
 const dialog=document.querySelector('dialog');
 if(dialog?.showModal){
  const view=dialog.querySelector('.viewer'),img=view.querySelector('img'),zoom=dialog.querySelector('.zoomButton');
@@ -122,6 +94,8 @@ if(dialog?.showModal){
     e.preventDefault();
     const thumb=link.querySelector('img');
     img.style.setProperty('--width',Math.max(420,Number(thumb.getAttribute('width')))+'px');
+    // Keep the zoom controls still while a lazy image is decoding.
+    img.style.aspectRatio='auto '+thumb.getAttribute('width')+' / '+thumb.getAttribute('height');
     img.src=link.href;img.alt=thumb.alt;
     dialog.showModal();setZoom(false);
   };

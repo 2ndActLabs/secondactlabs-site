@@ -1,0 +1,103 @@
+/* The same invitation closes the studio, the Journal and each essay. */
+.letter{
+  border-top:var(--line,var(--rule));
+  padding-block:clamp(64px,8vw,120px) clamp(76px,10vw,144px);
+  --letter-ink:#ecd1a8;
+  --letter-body:#c9c5bc;
+  --letter-serif:'EB Garamond',Garamond,Georgia,serif;
+  --letter-mono:'IBM Plex Mono',Plex,monospace;
+  display:grid;
+  grid-template-columns:1fr minmax(350px,.83fr);
+  align-items:center;
+  column-gap:clamp(48px,9vw,145px);
+  row-gap:32px;
+  text-align:left;
+}
+.letter h2{
+  margin:0 0 20px;
+  font:400 clamp(2.4rem,4.35vw,4.4rem)/1.02 var(--letter-serif);
+  letter-spacing:-.045em;
+  max-width:none;
+  text-wrap:balance;
+}
+.letter em{color:var(--letter-ink);font-weight:400}
+.letter p{
+  margin:0;
+  color:var(--letter-body);
+  font:400 clamp(1.0625rem,1.35vw,1.25rem)/1.55 Archivo,Arial,sans-serif;
+  letter-spacing:-.01em;
+  text-wrap:pretty;
+  max-width:45ch;
+}
+.letter form{min-width:0;margin:0}
+.letter .compose{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  border-bottom:1px solid #968573;
+  transition:border-color .2s;
+}
+.letter .compose:focus-within{border-color:var(--letter-ink)}
+.letter input{
+  width:100%;min-width:0;
+  appearance:none;
+  background:transparent;
+  color:var(--paper);
+  padding:13px 0;
+  font:400 1.125rem/1.44 Archivo,Arial,sans-serif;
+  border:0;border-radius:0;
+}
+.letter input::placeholder{color:#b7b1a9;opacity:1}
+.letter button{
+  appearance:none;
+  background:none;border:0;
+  white-space:nowrap;flex:none;
+  color:var(--letter-ink);
+  padding:0;
+  display:inline-flex;
+  align-items:center;gap:9px;
+  font:500 .75rem/1.4 var(--letter-mono);
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  min-height:48px;
+  cursor:pointer;
+}
+.letter button:hover{color:var(--paper)}
+.letter button svg{width:17px;height:14px;flex:none}
+.letter :focus-visible{outline:2px solid var(--letter-ink);outline-offset:4px}
+.letter .disclosure{
+  display:flex;align-items:center;flex-wrap:wrap;column-gap:.26em;padding-top:3px;
+  font:400 .875rem/1.5 Archivo,Arial,sans-serif;
+  letter-spacing:0;
+  text-transform:none;
+  color:#ada79d;
+}
+.letter .disclosure a,.letter noscript a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.letter a:hover{color:var(--paper)}
+.letter [aria-busy="true"] button{cursor:progress}
+.letter [hidden]{display:none}
+.letter .result{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 20px}
+.letter .result[hidden]{display:none}
+.letter .result p{font:italic 400 1.7rem/1.2 var(--letter-serif);color:var(--letter-ink)}
+.letter .result button{color:var(--paper)}
+.letter .error{display:block;color:#ffbd9d;font:400 1rem/1.4 Archivo,Arial,sans-serif;margin-top:12px}
+.letter .error:empty{display:none}
+.letter :disabled{cursor:default}
+@media(max-width:940px){
+  .letter{grid-template-columns:minmax(0,1fr);row-gap:26px}
+  .letter h2{font-size:clamp(2.35rem,8vw,3.7rem);margin-bottom:14px}
+  .letter form{max-width:540px}
+}
+@media(max-width:460px){
+  .letter .compose{gap:8px;flex-wrap:wrap}
+  .letter input{flex:1 0 8rem}
+  .letter input{font-size:1rem}
+  .letter button{font-size:.6875rem;letter-spacing:.07em;gap:6px}
+}
+@media(max-width:360px){
+  .letter .compose{flex-wrap:wrap;gap:0;border:0}
+  .letter input{flex:1 0 100%;border-bottom:1px solid #968573}
+  .letter .disclosure{padding-top:2px}
+}
+@media(prefers-reduced-motion:reduce){.letter .compose{transition:none}}
+@media(forced-colors:active){.letter :focus-visible{outline-color:Highlight}}

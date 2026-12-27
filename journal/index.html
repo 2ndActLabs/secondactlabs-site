@@ -17,10 +17,33 @@
 <meta name="twitter:description" content="Notes from Second Act Labs on building software.">
 <meta name="twitter:image" content="https://secondactlabs.com/journal/media/share.jpg">
 <meta name="twitter:image:alt" content="I appear to have created middle management. Second Act Labs Journal.">
+<link rel="stylesheet" href="../letter.css">
+<script src="../letter.js" defer></script>
 </head><body id="top">
-<header><a class="mark" href="https://secondactlabs.com/"><span>Second <em>Act</em> Labs</span></a><small><a href="https://secondactlabs.com/">Studio ↗</a></small></header>
-<main><div class="index"><h1>Journal</h1><a class="entry" href="middle-management/"><img src="media/ipad.jpg" alt="Silverkeep on iPad"><div><small>№ 01 &nbsp; / &nbsp; December 24, 2026</small><h2>I appear to have created <em>middle management.</em></h2><p class="dek">On the peculiar joy of making things and the terror of releasing them into the world.</p><small>Read the essay ↗</small></div></a></div></main>
-<footer><span>Built by &nbsp; <a class="mark" href="https://secondactlabs.com/"><span>Second <em>Act</em> Labs</span></a></span>
-<nav><a href="mailto:support@secondactlabs.com">Get in touch ↗</a><a href="https://x.com/2ndActBuilder">@2ndActBuilder ↗</a></nav></footer>
+<header><a class="mark" href="/"><span>Second <em>Act</em> Labs</span></a><small><a href="/">Studio ↗</a></small></header>
+<main><div class="index"><h1>Journal</h1><a class="entry" href="middle-management/"><img width="1600" height="1102" src="media/ipad.jpg" alt="Silverkeep on iPad"><div><small>№ 01 &nbsp; / &nbsp; December 24, 2026</small><h2>I appear to have created <em>middle management.</em></h2><p class="dek">On the peculiar joy of making things and the terror of releasing them into the world.</p><small>Read the essay ↗</small></div></a></div>
+<div class="journal-letter"><section class="letter" id="letters" aria-labelledby="letter-title">
+  <div>
+    <h2 id="letter-title">What I’m making <em>next.</em></h2>
+    <p>Occasionally, I make something new. Sometimes I write about what it took to make it. If you’d like, I’ll let you know.</p>
+  </div>
+  <form action="/api/letters" method="post" aria-label="Letters from Second Act Labs" novalidate>
+    <div class="compose">
+      <input type="email" aria-label="Your email address" aria-describedby="letter-note letter-error" placeholder="Your email address" name="email" autocomplete="email" maxlength="254" autocapitalize="none" spellcheck="false" required disabled>
+      <button type="submit" disabled>Keep me posted <svg width="17" height="14" viewBox="0 0 17 14" fill="none" aria-hidden="true"><path d="M0 7h16m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.3"/></svg></button>
+    </div>
+    <div class="result" hidden>
+      <p tabindex="-1" aria-describedby="letter-note">Thanks. You’re on the list.</p>
+      <button type="button">Another address</button>
+    </div>
+    <span id="letter-error" class="error" role="alert"></span>
+    <span class="disclosure" id="letter-note">Only for studio notes. <a href="mailto&#58;support&#64;secondactlabs.com?subject=Unsubscribe%20from%20studio%20notes">Unsubscribe by email</a></span>
+    <noscript>Turn on JavaScript to sign up, or <a href="mailto&#58;support&#64;secondactlabs.com?subject=Sign%20me%20up%20for%20studio%20notes">ask to join by email</a>.</noscript>
+  </form>
+</section>
+</div>
+</main>
+<footer><span>Built by &nbsp; <a class="mark" href="/"><span>Second <em>Act</em> Labs</span></a></span>
+<nav><a href="mailto&#58;support&#64;secondactlabs.com">Get in touch ↗</a><a href="https://x.com/2ndActBuilder">@2ndActBuilder ↗</a></nav></footer>
 
 </body></html>

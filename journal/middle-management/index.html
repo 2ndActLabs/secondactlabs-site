@@ -17,8 +17,10 @@
 <meta name="twitter:description" content="On the peculiar joy of making things and the terror of releasing them into the world.">
 <meta name="twitter:image" content="https://secondactlabs.com/journal/media/share.jpg">
 <meta name="twitter:image:alt" content="I appear to have created middle management. Second Act Labs Journal.">
+<link rel="stylesheet" href="../../letter.css">
+<script src="../../letter.js" defer></script>
 </head><body id="top">
-<header><a class="mark" href="https://secondactlabs.com/"><span>Second <em>Act</em> Labs</span></a><small><a href="../">Journal</a></small></header>
+<header><a class="mark" href="/"><span>Second <em>Act</em> Labs</span></a><small><a href="../">Journal</a></small></header>
 <main><div class="hero"><canvas id="hero-field" aria-hidden="true"></canvas>
 <div class="meta">№ 01 &nbsp; / &nbsp; <time datetime="2026-12-24">December 24, 2026</time> &nbsp; / &nbsp; 6 min</div>
 <h1>I appear to have created <em>middle management.</em></h1>
@@ -50,9 +52,9 @@
 <p>At some point during development, I became preoccupied with the behavior of light. Specifically, the light on the welcome screen.</p>
 <p>I had this image in my head of a dark room with sunlight entering through a series of narrow architectural openings. I wanted the light to have warmth and texture, to move almost imperceptibly. I wanted the mark of the application to emerge from it.</p>
 <p class="beat">I wanted opening the application to feel like arriving somewhere.</p>
-<figure class="ipad"><div><video width="1600" height="1102" aria-label="Warm light gently shifts across the Silverkeep welcome screen on iPad." controls muted playsinline preload="none" poster="../media/ipad.jpg" src="../media/ipad.mp4"></video></div><figcaption>02 / Silverkeep on iPad · Dec 23<button hidden type="button">Play</button></figcaption></figure>
+<figure class="ipad" id="first-light"><div><video id="welcome-film" width="1600" height="1102" aria-label="Warm light gently shifts across the Silverkeep welcome screen on iPad." controls muted playsinline preload="none" poster="../media/ipad.jpg" src="../media/ipad.mp4"></video></div><figcaption>02 / Silverkeep on iPad · Dec 23<button hidden type="button" aria-controls="welcome-film">Play</button></figcaption></figure>
 <p>Then there were the photographs themselves. I loved the idea that, as they appeared in the library, they might briefly resemble images developing in a darkroom. A little moment of anticipation before the color came through.</p>
-<figure class="mac"><div><video width="2048" height="1372" aria-label="Twelve sample photographs develop into color in the Mac library." controls muted playsinline preload="none" poster="../media/mac.jpg" src="../media/mac.mp4"></video></div><figcaption>03 / Developing photographs · Mac<button hidden type="button">Play</button></figcaption></figure>
+<figure class="mac"><div><video id="library-film" width="2048" height="1372" aria-label="Twelve sample photographs develop into color in the Mac library." controls muted playsinline preload="none" poster="../media/mac.jpg" src="../media/mac.mp4"></video></div><figcaption>03 / Developing photographs · Mac<button hidden type="button" aria-controls="library-film">Play</button></figcaption></figure>
 <p>I spent considerably more time on this than I care to admit. I have absolutely no evidence that anyone in the market for a private photo vault has ever based a purchasing decision on the quality of its simulated darkroom experience.</p>
 <p>I did it anyway.</p>
 <p>I kept coming back to the same question. Where else could I delight someone who had absolutely no reason to expect to be delighted?</p>
@@ -92,9 +94,31 @@
 <p>And somewhere along the way, I discovered just how much I love making things.</p>
 <p>You can <a href="https://www.getsilverkeep.com">explore a sample library</a> and see what I mean.</p>
 <p>In the meantime, I have some outstanding engineering work to attend to.</p>
-<p>And apparently, some personnel decisions to make.</p></article><nav class="end"><a href="../">← Journal</a><a href="#top">Back to top ↑</a></nav>
+<p>And apparently, some personnel decisions to make.</p></article>
+<div class="journal-letter postscript"><section class="letter" id="letters" aria-labelledby="letter-title">
+  <div>
+    <h2 id="letter-title">What I’m making <em>next.</em></h2>
+    <p>Occasionally, I make something new. Sometimes I write about what it took to make it. If you’d like, I’ll let you know.</p>
+  </div>
+  <form action="/api/letters" method="post" aria-label="Letters from Second Act Labs" novalidate>
+    <div class="compose">
+      <input type="email" aria-label="Your email address" aria-describedby="letter-note letter-error" placeholder="Your email address" name="email" autocomplete="email" maxlength="254" autocapitalize="none" spellcheck="false" required disabled>
+      <button type="submit" disabled>Keep me posted <svg width="17" height="14" viewBox="0 0 17 14" fill="none" aria-hidden="true"><path d="M0 7h16m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.3"/></svg></button>
+    </div>
+    <div class="result" hidden>
+      <p tabindex="-1" aria-describedby="letter-note">Thanks. You’re on the list.</p>
+      <button type="button">Another address</button>
+    </div>
+    <span id="letter-error" class="error" role="alert"></span>
+    <span class="disclosure" id="letter-note">Only for studio notes. <a href="mailto&#58;support&#64;secondactlabs.com?subject=Unsubscribe%20from%20studio%20notes">Unsubscribe by email</a></span>
+    <noscript>Turn on JavaScript to sign up, or <a href="mailto&#58;support&#64;secondactlabs.com?subject=Sign%20me%20up%20for%20studio%20notes">ask to join by email</a>.</noscript>
+  </form>
+</section>
+</div>
+<nav class="end"><a href="../">← Journal</a><a href="#top">Back to top ↑</a></nav>
 <dialog aria-label="Full size image"><nav><button class="zoomButton">Zoom in</button><button class="close">Close ×</button></nav><div class="viewer" tabindex="0" role="region" aria-label="Scrollable image"><img alt=""></div></dialog></main>
-<footer><span>Built by &nbsp; <a class="mark" href="https://secondactlabs.com/"><span>Second <em>Act</em> Labs</span></a></span>
-<nav><a href="mailto:support@secondactlabs.com">Get in touch ↗</a><a href="https://x.com/2ndActBuilder">@2ndActBuilder ↗</a></nav></footer>
+<footer><span>Built by &nbsp; <a class="mark" href="/"><span>Second <em>Act</em> Labs</span></a></span>
+<nav><a href="mailto&#58;support&#64;secondactlabs.com">Get in touch ↗</a><a href="https://x.com/2ndActBuilder">@2ndActBuilder ↗</a></nav></footer>
+<script src="../../films.js"></script>
 <script src="../journal.js"></script>
 </body></html>

@@ -24,7 +24,7 @@ Check parking rules for a New York City curb on iPhone, see when the rules chang
 
 ### [Silverkeep](https://www.getsilverkeep.com/) (In the Lab)
 
-An encrypted photo vault with a searchable library for iPhone and Mac. Browse, search and organize a private collection. Silverkeep is in development.
+An encrypted photo vault with a searchable library for iPhone, iPad and Mac. Browse, search and organize a private collection. Silverkeep is in development.
 
 ## The Second Act
 
@@ -36,5 +36,6 @@ Every product here began with something I wanted to exist. I hope you find somet
 
 ## Studio
 
+- [Journal](https://secondactlabs.com/journal/) — Essays on making software.
 - [Second Act Labs](https://secondactlabs.com/)
 - [Second Act Labs on X](https://x.com/2ndActBuilder)
